@@ -13,3 +13,5 @@ node main.ts
 ```
 
 Writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (default `/output`).
+
+Bounty: https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68
